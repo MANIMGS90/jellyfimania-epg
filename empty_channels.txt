@@ -25,6 +25,10 @@ CIUDAD.MAGAZINE..uy | CIUDAD MAGAZINE
 CIUDAD.MAGAZINE.HD..uy | CIUDAD MAGAZINE HD
 Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
+Canal.14.de.México.mx | Canal 14 de México
+Canal.14.de.México.sv | Canal 14 de México
+Canal.4.de.Costa.Rica.cr | Canal 4 de Costa Rica
+Canal.4.de.Costa.Rica.sv | Canal 4 de Costa Rica
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
 Canal.Decasa.sv | Canal Decasa
