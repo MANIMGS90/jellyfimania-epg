@@ -1,5 +1,4 @@
 +TELEVISIÓN.HD.uy | +TELEVISIÓN HD
-13VivaNicaragua.ni | NI - Canal 13 Viva Nicaragua
 316837 | TOONSCAST
 317571 | TNT SPORTS
 317595 | FOX PREMIUM
@@ -32,13 +31,14 @@ Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
+Canal.Azteca.Uno.-1.Hora.mx | Canal Azteca Uno -1 Hora
+Canal.Azteca.Uno.-1.Hora.sv | Canal Azteca Uno -1 Hora
 Canal.Decasa.sv | Canal Decasa
 Canal.El.Heraldo.TV.(México).mx | Canal El Heraldo TV (México)
 Canal.El.Heraldo.TV.(México).sv | Canal El Heraldo TV (México)
 Canal.Gol.TV.Estados.Unidos.sv | Canal Gol TV Estados Unidos
 Canal.Justicia.TV.(México).sv | Canal Justicia TV (México)
-Canal2Televicentro.ni | NI - Canal 2 Televicentro
-Cartoonito.gt | GT - Cartoonito Latin America
+Cine.Platino.cr | Cine Platino
 DAYSTAR.co | DAYSTAR
 DIRECTV.SPORTS(DTS7).co | DIRECTV SPORTS(DTS7)
 DIRECTV.SPORTS(DTS9).co | DIRECTV SPORTS(DTS9)
@@ -106,7 +106,6 @@ SAETA..uy | SAETA
 SPACE.REGIONAL.DTH.LIVE.(Space.HD).pe | SPACE REGIONAL DTH LIVE (Space HD)
 STAR.+.co | STAR +
 São.Paulo/SP...TV.Aparecida.(espelho).br | São Paulo/SP   TV Aparecida (espelho)
-São.Paulo/SP..AXN.HD.³.br | São Paulo/SP  AXN HD ³
 São.Paulo/SP..Band.HD.br | São Paulo/SP  Band HD
 São.Paulo/SP..Band.br | São Paulo/SP  Band
 São.Paulo/SP..Boa.Vontade.TV.br | São Paulo/SP  Boa Vontade TV
@@ -120,7 +119,6 @@ São.Paulo/SP..Comedy.Central.br | São Paulo/SP  Comedy Central
 São.Paulo/SP..Eurochannel.HD.br | São Paulo/SP  Eurochannel HD
 São.Paulo/SP..FISH.TV.HD.br | São Paulo/SP  FISH TV HD
 São.Paulo/SP..FISH.TV.br | São Paulo/SP  FISH TV
-São.Paulo/SP..FX.br | São Paulo/SP  FX
 São.Paulo/SP..Fashion.TV.HD.br | São Paulo/SP  Fashion TV HD
 São.Paulo/SP..GNT.br | São Paulo/SP  GNT
 São.Paulo/SP..Gazeta.HD.br | São Paulo/SP  Gazeta HD
@@ -145,8 +143,6 @@ São.Paulo/SP..Premiere.3.br | São Paulo/SP  Premiere 3
 São.Paulo/SP..Premiere.7.br | São Paulo/SP  Premiere 7
 São.Paulo/SP..Premiere.Clubes.HD.br | São Paulo/SP  Premiere Clubes HD
 São.Paulo/SP..Premiere.Clubes.br | São Paulo/SP  Premiere Clubes
-São.Paulo/SP..Record.HD.br | São Paulo/SP  Record HD
-São.Paulo/SP..Record.br | São Paulo/SP  Record
 São.Paulo/SP..Rede.21.br | São Paulo/SP  Rede 21
 São.Paulo/SP..Rede.Gospel.HD.br | São Paulo/SP  Rede Gospel HD
 São.Paulo/SP..Rede.Gospel.br | São Paulo/SP  Rede Gospel
