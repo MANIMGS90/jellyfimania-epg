@@ -76,8 +76,6 @@ FOX.PREMIUM.CINEMA.HD.(Fox.Cinema.HD).pe | FOX PREMIUM CINEMA HD (Fox Cinema HD)
 FOX.PREMIUM.MOVIES.HD.(FoxMoviesHD).pe | FOX PREMIUM MOVIES HD (FoxMoviesHD)
 FOX.SERIES.(Fox1).pe | FOX SERIES (Fox1)
 FOX.SERIES.HD.(FoxSeriesHD).pe | FOX SERIES HD (FoxSeriesHD)
-FOX.SPORTS.PREMIUM.(FoxSportsPrem).pe | FOX SPORTS PREMIUM (FoxSportsPrem)
-FOX.SPORTS.PREMIUM.mx | FOX SPORTS PREMIUM
 FRANCE.24.ESPAÑOL.HD.uy | FRANCE 24 ESPAÑOL HD
 FRANCE.24.INGLES.HD.uy | FRANCE 24 INGLES HD
 FXM.REGIONAL.OTT.(FX.Movies.DTH).pe | FXM REGIONAL OTT (FX Movies DTH)
@@ -129,6 +127,9 @@ São.Paulo/SP...TV.Brasil.2.br | São Paulo/SP   TV Brasil 2
 São.Paulo/SP...Universal.TV.HD.br | São Paulo/SP   Universal TV HD
 São.Paulo/SP..A.and.E.HD.br | São Paulo/SP  A and E HD
 São.Paulo/SP..A.and.E.br | São Paulo/SP  A and E
+São.Paulo/SP..AMC.HD.br | São Paulo/SP  AMC HD
+São.Paulo/SP..AMC.br | São Paulo/SP  AMC
+São.Paulo/SP..AXN.HD.³.br | São Paulo/SP  AXN HD ³
 São.Paulo/SP..AXN.br | São Paulo/SP  AXN
 São.Paulo/SP..Agro.Mais.HD..br | São Paulo/SP  Agro Mais HD
 São.Paulo/SP..Agro.Mais.br | São Paulo/SP  Agro Mais
@@ -157,7 +158,10 @@ São.Paulo/SP..Canal.Legislativo.br | São Paulo/SP  Canal Legislativo
 São.Paulo/SP..Canal.Rural.br | São Paulo/SP  Canal Rural
 São.Paulo/SP..Canal.de.Vendas.NET.br | São Paulo/SP  Canal de Vendas NET
 São.Paulo/SP..Canal.do.Boi.br | São Paulo/SP  Canal do Boi
+São.Paulo/SP..Cartoon.Network.HD.br | São Paulo/SP  Cartoon Network HD
+São.Paulo/SP..Cartoon.Network.br | São Paulo/SP  Cartoon Network
 São.Paulo/SP..Cartoonito.HD.br | São Paulo/SP  Cartoonito HD
+São.Paulo/SP..Cinecanal.br | São Paulo/SP  Cinecanal
 São.Paulo/SP..Cinemax.HD.³.br | São Paulo/SP  Cinemax HD ³
 São.Paulo/SP..Cinemax.br | São Paulo/SP  Cinemax
 São.Paulo/SP..Combate.HD.br | São Paulo/SP  Combate HD
@@ -189,6 +193,7 @@ São.Paulo/SP..FISH.TV.HD.br | São Paulo/SP  FISH TV HD
 São.Paulo/SP..FISH.TV.br | São Paulo/SP  FISH TV
 São.Paulo/SP..FOOD.NETWORK.HD.br | São Paulo/SP  FOOD NETWORK HD
 São.Paulo/SP..FX.HD.³.br | São Paulo/SP  FX HD ³
+São.Paulo/SP..FX.br | São Paulo/SP  FX
 São.Paulo/SP..Fashion.TV.HD.br | São Paulo/SP  Fashion TV HD
 São.Paulo/SP..Film&Arts.HD.br | São Paulo/SP  Film&Arts HD
 São.Paulo/SP..Food.Network.br | São Paulo/SP  Food Network
@@ -201,8 +206,6 @@ São.Paulo/SP..Globo.br | São Paulo/SP  Globo
 São.Paulo/SP..GloboNews.HD.³.br | São Paulo/SP  GloboNews HD ³
 São.Paulo/SP..GloboNews.br | São Paulo/SP  GloboNews
 São.Paulo/SP..Gloob.br | São Paulo/SP  Gloob
-São.Paulo/SP..Gloobinho.HD.br | São Paulo/SP  Gloobinho HD
-São.Paulo/SP..Gloobinho.br | São Paulo/SP  Gloobinho
 São.Paulo/SP..HBO.2.br | São Paulo/SP  HBO 2
 São.Paulo/SP..HBO.Family.HD.³.br | São Paulo/SP  HBO Family HD ³
 São.Paulo/SP..HBO.Family.br | São Paulo/SP  HBO Family
@@ -215,7 +218,6 @@ São.Paulo/SP..HBO.Xtreme.br | São Paulo/SP  HBO Xtreme
 São.Paulo/SP..HGTV.HD.br | São Paulo/SP  HGTV HD
 São.Paulo/SP..HGTV.br | São Paulo/SP  HGTV
 São.Paulo/SP..Hbo.Pop.br | São Paulo/SP  Hbo Pop
-São.Paulo/SP..History.Hd.br | São Paulo/SP  History Hd
 São.Paulo/SP..ID.HD.³.br | São Paulo/SP  ID HD ³
 São.Paulo/SP..ID.br | São Paulo/SP  ID
 São.Paulo/SP..LIKE.HD.br | São Paulo/SP  LIKE HD
@@ -242,19 +244,26 @@ São.Paulo/SP..Nickelodeon.HD.br | São Paulo/SP  Nickelodeon HD
 São.Paulo/SP..Nickelodeon.br | São Paulo/SP  Nickelodeon
 São.Paulo/SP..Off.HD.³.br | São Paulo/SP  Off HD ³
 São.Paulo/SP..Off.br | São Paulo/SP  Off
+São.Paulo/SP..PREMIERE.HD.3.³.br | São Paulo/SP  PREMIERE HD 3 ³
 São.Paulo/SP..PREMIERE.HD.4.³.br | São Paulo/SP  PREMIERE HD 4 ³
 São.Paulo/SP..Paramount.Network.HD..br | São Paulo/SP  Paramount Network HD
 São.Paulo/SP..Paramount.Network.br | São Paulo/SP  Paramount Network
 São.Paulo/SP..Play.TV.br | São Paulo/SP  Play TV
 São.Paulo/SP..Polishop.TV.br | São Paulo/SP  Polishop TV
+São.Paulo/SP..Premiere.2.br | São Paulo/SP  Premiere 2
 São.Paulo/SP..Premiere.3.br | São Paulo/SP  Premiere 3
+São.Paulo/SP..Premiere.4.br | São Paulo/SP  Premiere 4
 São.Paulo/SP..Premiere.6.br | São Paulo/SP  Premiere 6
 São.Paulo/SP..Premiere.7.br | São Paulo/SP  Premiere 7
 São.Paulo/SP..Premiere.Clubes.HD.br | São Paulo/SP  Premiere Clubes HD
 São.Paulo/SP..Premiere.Clubes.br | São Paulo/SP  Premiere Clubes
+São.Paulo/SP..Premiere.HD.2.br | São Paulo/SP  Premiere HD 2
 São.Paulo/SP..Prime.Box.Brazil.HD.³.br | São Paulo/SP  Prime Box Brazil HD ³
 São.Paulo/SP..Prime.Box.Brazil.br | São Paulo/SP  Prime Box Brazil
 São.Paulo/SP..RAI.International.br | São Paulo/SP  RAI International
+São.Paulo/SP..RIT.TV.br | São Paulo/SP  RIT TV
+São.Paulo/SP..Record.HD.br | São Paulo/SP  Record HD
+São.Paulo/SP..Record.br | São Paulo/SP  Record
 São.Paulo/SP..Rede.21.br | São Paulo/SP  Rede 21
 São.Paulo/SP..Rede.Gospel.HD.br | São Paulo/SP  Rede Gospel HD
 São.Paulo/SP..Rede.Gospel.br | São Paulo/SP  Rede Gospel
@@ -268,7 +277,9 @@ São.Paulo/SP..SIC.International.br | São Paulo/SP  SIC International
 São.Paulo/SP..STAR.CHANNEL.HD.br | São Paulo/SP  STAR CHANNEL HD
 São.Paulo/SP..Shoptime.TV.br | São Paulo/SP  Shoptime TV
 São.Paulo/SP..Sony.HD.³.br | São Paulo/SP  Sony HD ³
+São.Paulo/SP..Sony.br | São Paulo/SP  Sony
 São.Paulo/SP..Space.HD.³.br | São Paulo/SP  Space HD ³
+São.Paulo/SP..Space.br | São Paulo/SP  Space
 São.Paulo/SP..SporTV.2.HD.³.br | São Paulo/SP  SporTV 2 HD ³
 São.Paulo/SP..SporTV.2.br | São Paulo/SP  SporTV 2
 São.Paulo/SP..SporTV.3..br | São Paulo/SP  SporTV 3
@@ -287,7 +298,6 @@ São.Paulo/SP..TNT.SÉRIES.HD.br | São Paulo/SP  TNT SÉRIES HD
 São.Paulo/SP..TNT.br | São Paulo/SP  TNT
 São.Paulo/SP..TV.Brasil.HD.br | São Paulo/SP  TV Brasil HD
 São.Paulo/SP..TV.Brasil.br | São Paulo/SP  TV Brasil
-São.Paulo/SP..TV.Climatempo.br | São Paulo/SP  TV Climatempo
 São.Paulo/SP..TV.Câmara.br | São Paulo/SP  TV Câmara
 São.Paulo/SP..TV.Escola.br | São Paulo/SP  TV Escola
 São.Paulo/SP..TV.Justiça.br | São Paulo/SP  TV Justiça
@@ -310,6 +320,7 @@ São.Paulo/SP..Telecine.Premium.br | São Paulo/SP  Telecine Premium
 São.Paulo/SP..Telecine.Touch.HD.³.br | São Paulo/SP  Telecine Touch HD ³
 São.Paulo/SP..Telecine.Touch.br | São Paulo/SP  Telecine Touch
 São.Paulo/SP..Terra.Viva.br | São Paulo/SP  Terra Viva
+São.Paulo/SP..The.History.Channel.br | São Paulo/SP  The History Channel
 São.Paulo/SP..Tnt.novelas.HD.br | São Paulo/SP  Tnt novelas HD
 São.Paulo/SP..Tnt.novelas.br | São Paulo/SP  Tnt novelas
 São.Paulo/SP..Travel.Box.Brasil.HD..br | São Paulo/SP  Travel Box Brasil HD
@@ -329,6 +340,7 @@ TN.HD..uy | TN HD
 TN.HD.uy | TN HD
 TOROS.TV.(TorosTV).pe | TOROS TV (TorosTV)
 TRECE | 13 tv HD
+TUDNMexico.gt | GT - Tu Deportes Network (TUDN) México
 TV.GLOBO.HD..uy | TV GLOBO HD
 TVN.CHILE..uy | TVN CHILE
 TVN.CHILE.HD.uy | TVN CHILE HD
