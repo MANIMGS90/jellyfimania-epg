@@ -1,4 +1,3 @@
-+TELEVISIÓN.HD.uy | +TELEVISIÓN HD
 316837 | TOONSCAST
 317571 | TNT SPORTS
 317595 | FOX PREMIUM
@@ -11,11 +10,10 @@
 A&E.MUNDO..uy | A&E MUNDO
 A&E.MUNDO.HD..uy | A&E MUNDO HD
 A.and.E.MUNDO.HD.uy | A and E MUNDO HD
-A24..uy | A24
-A24.HD.uy | A24 HD
+ALLEGRO.HD..uy | ALLEGRO HD
+ALLEGRO.HD.uy | ALLEGRO HD
 AMERICA.2..uy | AMERICA 2
 ARTV.(ARTV).pe | ARTV (ARTV)
-ASPEN.uy | ASPEN
 ATV.pe | ATV HD DIRECTO
 Belo.Horizonte/MG...TV.Aparecida.(espelho).br | Belo Horizonte/MG   TV Aparecida (espelho)
 Belo.Horizonte/MG..Hbo.Mundi.br | Belo Horizonte/MG  Hbo Mundi
@@ -26,7 +24,7 @@ Belo.Horizonte/MG..Shoptime.br | Belo Horizonte/MG  Shoptime
 Belo.Horizonte/MG..TV.Pai.Eterno.br | Belo Horizonte/MG  TV Pai Eterno
 CANAL.4.MONTECARLO..uy | CANAL 4 MONTECARLO
 CANAL.5..uy | CANAL 5
-CANAL.A.HD.uy | CANAL A HD
+CANAL.7.HD.uy | CANAL 7 HD
 CANAL.EVENTOS.1001.uy | CANAL EVENTOS 1001
 CANAL.EVENTOS.32.uy | CANAL EVENTOS 32
 CANAL.N.(Canal.N).pe | CANAL N (Canal N)
@@ -39,6 +37,11 @@ Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
+Canal.5.de.República.Dominicana.(Telemicro).do | Canal 5 de República Dominicana (Telemicro)
+Canal.5.de.República.Dominicana.(Telemicro).sv | Canal 5 de República Dominicana (Telemicro)
+Canal.6.de.Costa.Rica.cr | Canal 6 de Costa Rica
+Canal.6.de.Costa.Rica.sv | Canal 6 de Costa Rica
+Canal.9.de.Honduras.(Vica).sv | Canal 9 de Honduras (Vica)
 Canal.Azteca.Uno.-1.Hora.mx | Canal Azteca Uno -1 Hora
 Canal.Azteca.Uno.-1.Hora.sv | Canal Azteca Uno -1 Hora
 Canal.Decasa.sv | Canal Decasa
@@ -46,20 +49,16 @@ Canal.El.Heraldo.TV.(México).mx | Canal El Heraldo TV (México)
 Canal.El.Heraldo.TV.(México).sv | Canal El Heraldo TV (México)
 Canal.Gol.TV.Estados.Unidos.sv | Canal Gol TV Estados Unidos
 Canal.Justicia.TV.(México).sv | Canal Justicia TV (México)
+Canal.VTV.Honduras.(Vica.TV).sv | Canal VTV Honduras (Vica TV)
 DAYSTAR.co | DAYSTAR
 DIRECTV.SPORTS(DTS7).co | DIRECTV SPORTS(DTS7)
 DIRECTV.SPORTS(DTS9).co | DIRECTV SPORTS(DTS9)
 DIRECTV.SPORTS.HD(DTSHD9).co | DIRECTV SPORTS HD(DTSHD9)
 DIRECTV.SPORTS.HD(DTVSHD).co | DIRECTV SPORTS HD(DTVSHD)
 DIRECTV.Sports.5(DTS6).co | DIRECTV Sports 5(DTS6)
-DISCOVERY.H.and.H.HD.uy | DISCOVERY H and H HD
 DISCOVERY.HOME.&.GARDEN.(HomeGarden).pe | DISCOVERY HOME & GARDEN (HomeGarden)
-DISCOVERY.TLC.HD..uy | DISCOVERY TLC HD
-DISCOVERY.TLC.HD.uy | DISCOVERY TLC HD
 DSPORTS.Radio(DTSR).co | DSPORTS Radio(DTSR)
 DSports.Radio(DTSR).co | DSports Radio(DTSR)
-DW.ESPAÑOL.HD.uy | DW ESPAÑOL HD
-EL.TRECE.INTER.HD.uy | EL TRECE INTER HD
 ENLACE.TBN.(Enlace).pe | ENLACE TBN (Enlace)
 ENTERTAINMENT.TELEVISION..uy | ENTERTAINMENT TELEVISION
 ENTERTAINMENT.TELEVISION.uy | ENTERTAINMENT TELEVISION
@@ -76,8 +75,6 @@ FOX.PREMIUM.CINEMA.HD.(Fox.Cinema.HD).pe | FOX PREMIUM CINEMA HD (Fox Cinema HD)
 FOX.PREMIUM.MOVIES.HD.(FoxMoviesHD).pe | FOX PREMIUM MOVIES HD (FoxMoviesHD)
 FOX.SERIES.(Fox1).pe | FOX SERIES (Fox1)
 FOX.SERIES.HD.(FoxSeriesHD).pe | FOX SERIES HD (FoxSeriesHD)
-FRANCE.24.ESPAÑOL.HD.uy | FRANCE 24 ESPAÑOL HD
-FRANCE.24.INGLES.HD.uy | FRANCE 24 INGLES HD
 FXM.REGIONAL.OTT.(FX.Movies.DTH).pe | FXM REGIONAL OTT (FX Movies DTH)
 GLOBAL.(RED.TV).pe | GLOBAL (RED TV)
 GOL.PERU.HD.(GOL.PERU.HD).pe | GOL PERU HD (GOL PERU HD)
@@ -87,14 +84,11 @@ HOME.&.HEALTH.(Home&Health).pe | HOME & HEALTH (Home&Health)
 HOME.&.HEALTH.HD.(Home&HealthHD).pe | HOME & HEALTH HD (Home&HealthHD)
 HOME.AND.HEALTH..uy | HOME AND HEALTH
 HOME.AND.HEALTH.HD..uy | HOME AND HEALTH HD
-KANAL.D.HD.uy | KANAL D HD
-LA.NACION.HD.uy | LA NACION HD
 LA.TELE.PERU.(La.Tele).pe | LA TELE PERU (La Tele)
 M+ ACCIÓN HD | ACCION por M+  HD
 M+ CLÁSICOS HD | CLASICOS por M+ HD | CLASICOS por M+ HD (2)
 M+ DRAMA HD | DRAMA por M+ | DRAMA por M+ FHD
 M+ Indie HD | INDIE por M+ | INDIE por M+ FHD
-MAGAZINE.HD.uy | MAGAZINE HD
 MAROÑAS.HD.uy | MAROÑAS HD
 MOVISTAR.EVENTOS.(Movistar.Eventos).pe | MOVISTAR EVENTOS (Movistar Eventos)
 MTV.CLUB..uy | MTV CLUB
@@ -114,8 +108,8 @@ PODER.JUDICIAL.(JusticiaTV).pe | PODER JUDICIAL (JusticiaTV)
 PRIME.VIDEO.co | PRIME VIDEO
 Portal.DIRECTV.Sports(DTVS).co | Portal DIRECTV Sports(DTVS)
 QUALITY.CHANNEL.(Quality).pe | QUALITY CHANNEL (Quality)
-RAI..uy | RAI
-RAI.HD.uy | RAI HD
+QUIERO..uy | QUIERO
+QUIERO.HD.uy | QUIERO HD
 RAI.TV.(RAI).pe | RAI TV (RAI)
 RCN.HDTV.2.(RCNHD2).co | RCN HDTV 2 (RCNHD2)
 RPP.TV.(RPP.TV).pe | RPP TV (RPP TV)
@@ -160,7 +154,6 @@ São.Paulo/SP..Canal.de.Vendas.NET.br | São Paulo/SP  Canal de Vendas NET
 São.Paulo/SP..Canal.do.Boi.br | São Paulo/SP  Canal do Boi
 São.Paulo/SP..Cartoon.Network.HD.br | São Paulo/SP  Cartoon Network HD
 São.Paulo/SP..Cartoon.Network.br | São Paulo/SP  Cartoon Network
-São.Paulo/SP..Cartoonito.HD.br | São Paulo/SP  Cartoonito HD
 São.Paulo/SP..Cinecanal.br | São Paulo/SP  Cinecanal
 São.Paulo/SP..Cinemax.HD.³.br | São Paulo/SP  Cinemax HD ³
 São.Paulo/SP..Cinemax.br | São Paulo/SP  Cinemax
@@ -188,6 +181,8 @@ São.Paulo/SP..Disney.Channel.br | São Paulo/SP  Disney Channel
 São.Paulo/SP..DogTV.HD.br | São Paulo/SP  DogTV HD
 São.Paulo/SP..E!..br | São Paulo/SP  E!
 São.Paulo/SP..E!.HD.br | São Paulo/SP  E! HD
+São.Paulo/SP..ESPN.4.HD.br | São Paulo/SP  ESPN 4 HD
+São.Paulo/SP..Espn.4.br | São Paulo/SP  Espn 4
 São.Paulo/SP..Eurochannel.HD.br | São Paulo/SP  Eurochannel HD
 São.Paulo/SP..FISH.TV.HD.br | São Paulo/SP  FISH TV HD
 São.Paulo/SP..FISH.TV.br | São Paulo/SP  FISH TV
@@ -206,7 +201,6 @@ São.Paulo/SP..Globo.br | São Paulo/SP  Globo
 São.Paulo/SP..GloboNews.HD.³.br | São Paulo/SP  GloboNews HD ³
 São.Paulo/SP..GloboNews.br | São Paulo/SP  GloboNews
 São.Paulo/SP..Gloob.br | São Paulo/SP  Gloob
-São.Paulo/SP..HBO.2.br | São Paulo/SP  HBO 2
 São.Paulo/SP..HBO.Family.HD.³.br | São Paulo/SP  HBO Family HD ³
 São.Paulo/SP..HBO.Family.br | São Paulo/SP  HBO Family
 São.Paulo/SP..HBO.HD.2.³.br | São Paulo/SP  HBO HD 2 ³
@@ -235,9 +229,11 @@ São.Paulo/SP..Modo.viagem.br | São Paulo/SP  Modo viagem
 São.Paulo/SP..Mosaico.Multijogos.br | São Paulo/SP  Mosaico Multijogos
 São.Paulo/SP..Multishow.HD.³.br | São Paulo/SP  Multishow HD ³
 São.Paulo/SP..Multishow.br | São Paulo/SP  Multishow
+São.Paulo/SP..Music.Box.Brazil.HD.³.br | São Paulo/SP  Music Box Brazil HD ³
 São.Paulo/SP..Music.Box.Brazil.br | São Paulo/SP  Music Box Brazil
 São.Paulo/SP..NHK.World.Premium.br | São Paulo/SP  NHK World Premium
 São.Paulo/SP..National.Geographic.HD.³.br | São Paulo/SP  National Geographic HD ³
+São.Paulo/SP..National.Geographic.br | São Paulo/SP  National Geographic
 São.Paulo/SP..Nick.Jr..br | São Paulo/SP  Nick Jr.
 São.Paulo/SP..Nick.Jr.HD.³.br | São Paulo/SP  Nick Jr HD ³
 São.Paulo/SP..Nickelodeon.HD.br | São Paulo/SP  Nickelodeon HD
@@ -280,10 +276,8 @@ São.Paulo/SP..Sony.HD.³.br | São Paulo/SP  Sony HD ³
 São.Paulo/SP..Sony.br | São Paulo/SP  Sony
 São.Paulo/SP..Space.HD.³.br | São Paulo/SP  Space HD ³
 São.Paulo/SP..Space.br | São Paulo/SP  Space
-São.Paulo/SP..SporTV.2.HD.³.br | São Paulo/SP  SporTV 2 HD ³
 São.Paulo/SP..SporTV.2.br | São Paulo/SP  SporTV 2
 São.Paulo/SP..SporTV.3..br | São Paulo/SP  SporTV 3
-São.Paulo/SP..SporTV.3.HD.³.br | São Paulo/SP  SporTV 3 HD ³
 São.Paulo/SP..SporTV.HD.³.br | São Paulo/SP  SporTV HD ³
 São.Paulo/SP..Star.Channel.br | São Paulo/SP  Star Channel
 São.Paulo/SP..Studio.Universal.HD.br | São Paulo/SP  Studio Universal HD
@@ -304,7 +298,6 @@ São.Paulo/SP..TV.Justiça.br | São Paulo/SP  TV Justiça
 São.Paulo/SP..TV.Korea.br | São Paulo/SP  TV Korea
 São.Paulo/SP..TV.Pai.Eterno.br | São Paulo/SP  TV Pai Eterno
 São.Paulo/SP..TV.Rá.Tim.Bum.HD.³.br | São Paulo/SP  TV Rá Tim Bum HD ³
-São.Paulo/SP..TV.Rá.Tim.Bum.br | São Paulo/SP  TV Rá Tim Bum
 São.Paulo/SP..TV.Senado.br | São Paulo/SP  TV Senado
 São.Paulo/SP..TV5.Monde.br | São Paulo/SP  TV5 Monde
 São.Paulo/SP..Telecine.Action.HD.³.br | São Paulo/SP  Telecine Action HD ³
@@ -331,19 +324,13 @@ São.Paulo/SP..Woohoo.HD.br | São Paulo/SP  Woohoo HD
 São.Paulo/SP..Woohoo.br | São Paulo/SP  Woohoo
 São.Paulo/SP..ZooMoo.HD.br | São Paulo/SP  ZooMoo HD
 São.Paulo/SP..ZooMoo.br | São Paulo/SP  ZooMoo
-São.Paulo/SP..cartoonito.br | São Paulo/SP  cartoonito
 TBS.VERY.FUNNY.(TBS).pe | TBS VERY FUNNY (TBS)
 TBS.VERY.FUNNY.HD.(TBS.Very.Funny.HD).pe | TBS VERY FUNNY HD (TBS Very Funny HD)
 TELEFE.INTER..uy | TELEFE INTER
-TN..uy | TN
-TN.HD..uy | TN HD
-TN.HD.uy | TN HD
 TOROS.TV.(TorosTV).pe | TOROS TV (TorosTV)
 TRECE | 13 tv HD
-TUDNMexico.gt | GT - Tu Deportes Network (TUDN) México
 TV.GLOBO.HD..uy | TV GLOBO HD
-TVN.CHILE..uy | TVN CHILE
-TVN.CHILE.HD.uy | TVN CHILE HD
+VICA.hn | HN - Programación VICA
 VOA.(VOA).pe | VOA (VOA)
 WIPR.pr | WIPR
 Win.Sports.Premium(Win+).co | Win Sports Premium(Win+)
