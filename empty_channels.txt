@@ -16,6 +16,7 @@ ATV.pe | ATV HD DIRECTO
 Belo.Horizonte/MG...TV.Aparecida.(espelho).br | Belo Horizonte/MG   TV Aparecida (espelho)
 Belo.Horizonte/MG..Polishop.br | Belo Horizonte/MG  Polishop
 Belo.Horizonte/MG..Shoptime.br | Belo Horizonte/MG  Shoptime
+Belo.Horizonte/MG..TV.Pai.Eterno.br | Belo Horizonte/MG  TV Pai Eterno
 CANAL.4.MONTECARLO..uy | CANAL 4 MONTECARLO
 CANAL.5..uy | CANAL 5
 CANAL.EVENTOS.1001.uy | CANAL EVENTOS 1001
@@ -30,13 +31,17 @@ Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
+Canal.Agrotendencia.TV.cr | Canal Agrotendencia TV
+Canal.Agrotendencia.TV.sv | Canal Agrotendencia TV
 Canal.Azteca.Uno.-1.Hora.mx | Canal Azteca Uno -1 Hora
 Canal.Azteca.Uno.-1.Hora.sv | Canal Azteca Uno -1 Hora
+Canal.CineClick.sv | Canal CineClick
 Canal.Decasa.sv | Canal Decasa
 Canal.El.Heraldo.TV.(México).mx | Canal El Heraldo TV (México)
 Canal.El.Heraldo.TV.(México).sv | Canal El Heraldo TV (México)
 Canal.Gol.TV.Estados.Unidos.sv | Canal Gol TV Estados Unidos
 Canal.Justicia.TV.(México).sv | Canal Justicia TV (México)
+Canal.TN23.sv | Canal TN23
 DAYSTAR.co | DAYSTAR
 DIRECTV.SPORTS(DTS7).co | DIRECTV SPORTS(DTS7)
 DIRECTV.SPORTS(DTS9).co | DIRECTV SPORTS(DTS9)
@@ -138,6 +143,8 @@ São.Paulo/SP..Off.HD.³.br | São Paulo/SP  Off HD ³
 São.Paulo/SP..Paramount.Network.HD..br | São Paulo/SP  Paramount Network HD
 São.Paulo/SP..Paramount.Network.br | São Paulo/SP  Paramount Network
 São.Paulo/SP..Polishop.TV.br | São Paulo/SP  Polishop TV
+São.Paulo/SP..Record.HD.br | São Paulo/SP  Record HD
+São.Paulo/SP..Record.br | São Paulo/SP  Record
 São.Paulo/SP..Rede.21.br | São Paulo/SP  Rede 21
 São.Paulo/SP..Rede.TV.HD.br | São Paulo/SP  Rede TV HD
 São.Paulo/SP..Rede.TV.br | São Paulo/SP  Rede TV
