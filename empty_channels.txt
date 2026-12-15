@@ -1,3 +1,4 @@
+13VivaNicaragua.ni | NI - Canal 13 Viva Nicaragua
 316837 | TOONSCAST
 317571 | TNT SPORTS
 317595 | FOX PREMIUM
@@ -13,8 +14,10 @@ A.and.E.MUNDO.HD.uy | A and E MUNDO HD
 AMERICA.2..uy | AMERICA 2
 ARTV.(ARTV).pe | ARTV (ARTV)
 ATV.pe | ATV HD DIRECTO
+AandE.ve | VE - AandE
 Belo.Horizonte/MG...TV.Aparecida.(espelho).br | Belo Horizonte/MG   TV Aparecida (espelho)
 Belo.Horizonte/MG..Polishop.br | Belo Horizonte/MG  Polishop
+Belo.Horizonte/MG..Premiere.7.br | Belo Horizonte/MG  Premiere 7
 Belo.Horizonte/MG..Shoptime.br | Belo Horizonte/MG  Shoptime
 Belo.Horizonte/MG..TV.Pai.Eterno.br | Belo Horizonte/MG  TV Pai Eterno
 CANAL.4.MONTECARLO..uy | CANAL 4 MONTECARLO
@@ -27,21 +30,58 @@ CIUDAD.MAGAZINE..uy | CIUDAD MAGAZINE
 CIUDAD.MAGAZINE.HD..uy | CIUDAD MAGAZINE HD
 Campinas/SP..Canal.do.Boi.br | Campinas/SP  Canal do Boi
 Campinas/SP..Film&Arts.br | Campinas/SP  Film&Arts
+Canal.11.de.Costa.Rica.cr | Canal 11 de Costa Rica
+Canal.11.de.Costa.Rica.sv | Canal 11 de Costa Rica
+Canal.11.de.Guatemala.sv | Canal 11 de Guatemala
+Canal.12.de.El.Salvador.sv | Canal 12 de El Salvador
+Canal.13.de.Costa.Rica.cr | Canal 13 de Costa Rica
+Canal.13.de.Costa.Rica.sv | Canal 13 de Costa Rica
+Canal.13.de.Guatemala.sv | Canal 13 de Guatemala
+Canal.13.de.Nicaragua.(Viva.Nicaragua).sv | Canal 13 de Nicaragua (Viva Nicaragua)
 Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
+Canal.2.de.El.Salvador.sv | Canal 2 de El Salvador
+Canal.2.de.Nicaragua.(Televicentro).sv | Canal 2 de Nicaragua (Televicentro)
+Canal.2.de.República.Dominicana.(Teleantillas).do | Canal 2 de República Dominicana (Teleantillas)
+Canal.2.de.República.Dominicana.(Teleantillas).sv | Canal 2 de República Dominicana (Teleantillas)
+Canal.21.de.El.Salvador.(Megavisión).sv | Canal 21 de El Salvador (Megavisión)
+Canal.29.de.TeleUniverso.(República.Dominicana).do | Canal 29 de TeleUniverso (República Dominicana)
+Canal.29.de.TeleUniverso.(República.Dominicana).sv | Canal 29 de TeleUniverso (República Dominicana)
+Canal.3.de.Guatemala.sv | Canal 3 de Guatemala
+Canal.37.de.República.Dominicana.(CDN).do | Canal 37 de República Dominicana (CDN)
+Canal.37.de.República.Dominicana.(CDN).sv | Canal 37 de República Dominicana (CDN)
+Canal.4.de.Costa.Rica.cr | Canal 4 de Costa Rica
+Canal.4.de.Costa.Rica.sv | Canal 4 de Costa Rica
+Canal.4.de.El.Salvador.sv | Canal 4 de El Salvador
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
-Canal.Agrotendencia.TV.cr | Canal Agrotendencia TV
-Canal.Agrotendencia.TV.sv | Canal Agrotendencia TV
+Canal.5.El.Líder.(Honduras).sv | Canal 5 El Líder (Honduras)
+Canal.6.de.El.Salvador.sv | Canal 6 de El Salvador
+Canal.7.de.Antena.Latina.(República.Dominicana).do | Canal 7 de Antena Latina (República Dominicana)
+Canal.7.de.Antena.Latina.(República.Dominicana).sv | Canal 7 de Antena Latina (República Dominicana)
+Canal.7.de.Guatemala.sv | Canal 7 de Guatemala
+Canal.9.de.Color.Visión.(República.Dominicana).do | Canal 9 de Color Visión (República Dominicana)
+Canal.9.de.Color.Visión.(República.Dominicana).sv | Canal 9 de Color Visión (República Dominicana)
 Canal.Azteca.Uno.-1.Hora.mx | Canal Azteca Uno -1 Hora
 Canal.Azteca.Uno.-1.Hora.sv | Canal Azteca Uno -1 Hora
-Canal.CineClick.sv | Canal CineClick
 Canal.Decasa.sv | Canal Decasa
 Canal.El.Heraldo.TV.(México).mx | Canal El Heraldo TV (México)
 Canal.El.Heraldo.TV.(México).sv | Canal El Heraldo TV (México)
+Canal.Extra.TV.42.de.Costa.Rica.cr | Canal Extra TV 42 de Costa Rica
+Canal.Extra.TV.42.de.Costa.Rica.sv | Canal Extra TV 42 de Costa Rica
 Canal.Gol.TV.Estados.Unidos.sv | Canal Gol TV Estados Unidos
 Canal.Justicia.TV.(México).sv | Canal Justicia TV (México)
-Canal.TN23.sv | Canal TN23
+Canal.La.Red.TV.(Guatemala).sv | Canal La Red TV (Guatemala)
+Canal.Sony.Centro.sv | Canal Sony Centro
+Canal.Telecentro.(13.de.República.Dominicana).do | Canal Telecentro (13 de República Dominicana)
+Canal.Telecentro.(13.de.República.Dominicana).sv | Canal Telecentro (13 de República Dominicana)
+Canal.Telesistema.11.(República.Dominicana).do | Canal Telesistema 11 (República Dominicana)
+Canal.Telesistema.11.(República.Dominicana).sv | Canal Telesistema 11 (República Dominicana)
+Canal.Telesistema.Informativo.(TSI).(Honduras).sv | Canal Telesistema Informativo (TSI) (Honduras)
+Canal.Teleunion.(República.Dominicana).do | Canal Teleunion (República Dominicana)
+Canal.Teleunion.(República.Dominicana).sv | Canal Teleunion (República Dominicana)
+Canal2Televicentro.ni | NI - Canal 2 Televicentro
+Cartoonito.gt | GT - Cartoonito Latin America
 DAYSTAR.co | DAYSTAR
 DIRECTV.SPORTS(DTS7).co | DIRECTV SPORTS(DTS7)
 DIRECTV.SPORTS(DTS9).co | DIRECTV SPORTS(DTS9)
@@ -103,6 +143,7 @@ RPP.TV.(RPP.TV).pe | RPP TV (RPP TV)
 SAETA..uy | SAETA
 SPACE.REGIONAL.DTH.LIVE.(Space.HD).pe | SPACE REGIONAL DTH LIVE (Space HD)
 STAR.+.co | STAR +
+São.Paulo/SP...TV.Aparecida.(espelho).br | São Paulo/SP   TV Aparecida (espelho)
 São.Paulo/SP..Band.HD.br | São Paulo/SP  Band HD
 São.Paulo/SP..Band.br | São Paulo/SP  Band
 São.Paulo/SP..Boa.Vontade.TV.br | São Paulo/SP  Boa Vontade TV
@@ -114,18 +155,23 @@ São.Paulo/SP..Canal.do.Boi.br | São Paulo/SP  Canal do Boi
 São.Paulo/SP..Cinecanal.br | São Paulo/SP  Cinecanal
 São.Paulo/SP..Comedy.Central.HD.br | São Paulo/SP  Comedy Central HD
 São.Paulo/SP..Comedy.Central.br | São Paulo/SP  Comedy Central
+São.Paulo/SP..Cultura.HD.br | São Paulo/SP  Cultura HD
+São.Paulo/SP..Cultura.br | São Paulo/SP  Cultura
 São.Paulo/SP..Curta!.HD.br | São Paulo/SP  Curta! HD
 São.Paulo/SP..Curta!.br | São Paulo/SP  Curta!
 São.Paulo/SP..Discovery.Home.and.Health.br | São Paulo/SP  Discovery Home and Health
+São.Paulo/SP..Discovery.Turbo.HD.³.br | São Paulo/SP  Discovery Turbo HD ³
 São.Paulo/SP..DogTV.HD.br | São Paulo/SP  DogTV HD
 São.Paulo/SP..Eurochannel.HD.br | São Paulo/SP  Eurochannel HD
 São.Paulo/SP..FOOD.NETWORK.HD.br | São Paulo/SP  FOOD NETWORK HD
+São.Paulo/SP..FX.br | São Paulo/SP  FX
 São.Paulo/SP..Fashion.TV.HD.br | São Paulo/SP  Fashion TV HD
 São.Paulo/SP..Film&Arts.HD.br | São Paulo/SP  Film&Arts HD
 São.Paulo/SP..Food.Network.br | São Paulo/SP  Food Network
 São.Paulo/SP..GNT.HD.³.br | São Paulo/SP  GNT HD ³
 São.Paulo/SP..Globo.HD.br | São Paulo/SP  Globo HD
 São.Paulo/SP..Globo.br | São Paulo/SP  Globo
+São.Paulo/SP..HBO.2.br | São Paulo/SP  HBO 2
 São.Paulo/SP..HBO.Family.HD.³.br | São Paulo/SP  HBO Family HD ³
 São.Paulo/SP..HGTV.HD.br | São Paulo/SP  HGTV HD
 São.Paulo/SP..HGTV.br | São Paulo/SP  HGTV
@@ -143,11 +189,14 @@ São.Paulo/SP..Off.HD.³.br | São Paulo/SP  Off HD ³
 São.Paulo/SP..Paramount.Network.HD..br | São Paulo/SP  Paramount Network HD
 São.Paulo/SP..Paramount.Network.br | São Paulo/SP  Paramount Network
 São.Paulo/SP..Polishop.TV.br | São Paulo/SP  Polishop TV
+São.Paulo/SP..Premiere.4.br | São Paulo/SP  Premiere 4
 São.Paulo/SP..Record.HD.br | São Paulo/SP  Record HD
 São.Paulo/SP..Record.br | São Paulo/SP  Record
 São.Paulo/SP..Rede.21.br | São Paulo/SP  Rede 21
 São.Paulo/SP..Rede.TV.HD.br | São Paulo/SP  Rede TV HD
 São.Paulo/SP..Rede.TV.br | São Paulo/SP  Rede TV
+São.Paulo/SP..Rede.Vida.HD.br | São Paulo/SP  Rede Vida HD
+São.Paulo/SP..Rede.Vida.br | São Paulo/SP  Rede Vida
 São.Paulo/SP..SBT.HD.br | São Paulo/SP  SBT HD
 São.Paulo/SP..SBT.br | São Paulo/SP  SBT
 São.Paulo/SP..STAR.CHANNEL.HD.br | São Paulo/SP  STAR CHANNEL HD
@@ -155,7 +204,10 @@ São.Paulo/SP..Shoptime.TV.br | São Paulo/SP  Shoptime TV
 São.Paulo/SP..Star.Channel.br | São Paulo/SP  Star Channel
 São.Paulo/SP..TLC.HD.³.br | São Paulo/SP  TLC HD ³
 São.Paulo/SP..TV.Pai.Eterno.br | São Paulo/SP  TV Pai Eterno
+São.Paulo/SP..Telecine.Cult.br | São Paulo/SP  Telecine Cult
+São.Paulo/SP..Telecine.Fun.br | São Paulo/SP  Telecine Fun
 São.Paulo/SP..Terra.Viva.br | São Paulo/SP  Terra Viva
+São.Paulo/SP..Travel.Box.Brasil.HD..br | São Paulo/SP  Travel Box Brasil HD
 São.Paulo/SP..Woohoo.HD.br | São Paulo/SP  Woohoo HD
 São.Paulo/SP..Woohoo.br | São Paulo/SP  Woohoo
 TBS.VERY.FUNNY.(TBS).pe | TBS VERY FUNNY (TBS)
@@ -164,6 +216,7 @@ TELEFE.INTER..uy | TELEFE INTER
 TOROS.TV.(TorosTV).pe | TOROS TV (TorosTV)
 TRECE | 13 tv HD
 TV.GLOBO.HD..uy | TV GLOBO HD
+VICA.hn | HN - Programación VICA
 VOA.(VOA).pe | VOA (VOA)
 WIPR.pr | WIPR
 Win.Sports.Premium(Win+).co | Win Sports Premium(Win+)
