@@ -189,8 +189,10 @@ São.Paulo/SP..HBO.Family.HD.³.br | São Paulo/SP  HBO Family HD ³
 São.Paulo/SP..HBO.HD.2.³.br | São Paulo/SP  HBO HD 2 ³
 São.Paulo/SP..HBO.HD.³.br | São Paulo/SP  HBO HD ³
 São.Paulo/SP..HBO.MUNDI.HD.br | São Paulo/SP  HBO MUNDI HD
+São.Paulo/SP..HBO.POP.HD.br | São Paulo/SP  HBO POP HD
 São.Paulo/SP..HBO.Signature.HD.³.br | São Paulo/SP  HBO Signature HD ³
 São.Paulo/SP..HBO.Signature.br | São Paulo/SP  HBO Signature
+São.Paulo/SP..Hbo.Pop.br | São Paulo/SP  Hbo Pop
 São.Paulo/SP..History.Hd.br | São Paulo/SP  History Hd
 São.Paulo/SP..ID.HD.³.br | São Paulo/SP  ID HD ³
 São.Paulo/SP..ID.br | São Paulo/SP  ID
