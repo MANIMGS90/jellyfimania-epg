@@ -1,3 +1,4 @@
+316810 | PARAMOUNT CHANNEL
 316837 | TOONSCAST
 317571 | TNT SPORTS
 317595 | FOX PREMIUM
@@ -25,14 +26,19 @@ Canal.13.de.Panamá.(Telemetro).pa | Canal 13 de Panamá (Telemetro)
 Canal.13.de.Panamá.(Telemetro).sv | Canal 13 de Panamá (Telemetro)
 Canal.4.de.Panamá.(RPC.TV).pa | Canal 4 de Panamá (RPC TV)
 Canal.4.de.Panamá.(RPC.TV).sv | Canal 4 de Panamá (RPC TV)
-Canal.Capital.(Colombia).ar | Canal Capital (Colombia)
-Canal.Capital.(Colombia).sv | Canal Capital (Colombia)
-Canal.Capital.co | Canal Capital
 Canal.Decasa.sv | Canal Decasa
 Canal.El.Heraldo.TV.(México).mx | Canal El Heraldo TV (México)
 Canal.El.Heraldo.TV.(México).sv | Canal El Heraldo TV (México)
 Canal.Gol.TV.Estados.Unidos.sv | Canal Gol TV Estados Unidos
 Canal.Justicia.TV.(México).sv | Canal Justicia TV (México)
+Canal.Paramount.Channel.(Chile).cl | Canal Paramount Channel (Chile)
+Canal.Paramount.Channel.(Costa.Rica).cr | Canal Paramount Channel (Costa Rica)
+Canal.Paramount.Channel.(Ecuador).ec | Canal Paramount Channel (Ecuador)
+Canal.Paramount.Channel.(México).mx | Canal Paramount Channel (México)
+Canal.Paramount.Channel.(México).sv | Canal Paramount Channel (México)
+Canal.Paramount.Channel.(Panamá).pa | Canal Paramount Channel (Panamá)
+Canal.Paramount.Channel.(República.Dominicana).do | Canal Paramount Channel (República Dominicana)
+Canal.Paramount.Channel.Latinoamérica.sv | Canal Paramount Channel Latinoamérica
 DAYSTAR.co | DAYSTAR
 DIRECTV.SPORTS(DTS7).co | DIRECTV SPORTS(DTS7)
 DIRECTV.SPORTS(DTS9).co | DIRECTV SPORTS(DTS9)
@@ -72,6 +78,7 @@ M+ ACCIÓN HD | ACCION por M+  HD
 M+ CLÁSICOS HD | CLASICOS por M+ HD | CLASICOS por M+ HD (2)
 M+ DRAMA HD | DRAMA por M+ | DRAMA por M+ FHD
 M+ Indie HD | INDIE por M+ | INDIE por M+ FHD
+MAROÑAS.HD.uy | MAROÑAS HD
 MOVISTAR.EVENTOS.(Movistar.Eventos).pe | MOVISTAR EVENTOS (Movistar Eventos)
 MTV.CLUB..uy | MTV CLUB
 NETFLIX.co | NETFLIX
@@ -86,6 +93,9 @@ NUEVO.SIGLO.TV..uy | NUEVO SIGLO TV
 NUEVO.SIGLO.TV.HD..uy | NUEVO SIGLO TV HD
 PODER.JUDICIAL.(JusticiaTV).pe | PODER JUDICIAL (JusticiaTV)
 PRIME.VIDEO.co | PRIME VIDEO
+Paramount Channel.co | PARAMOUNT CHANNEL FHD
+Paramount.Channel.br | Paramount Channel
+Paramount.Channel.co | Paramount Channel
 Portal.DIRECTV.Sports(DTVS).co | Portal DIRECTV Sports(DTVS)
 QUALITY.CHANNEL.(Quality).pe | QUALITY CHANNEL (Quality)
 RAI.TV.(RAI).pe | RAI TV (RAI)
@@ -96,10 +106,12 @@ SPACE.REGIONAL.DTH.LIVE.(Space.HD).pe | SPACE REGIONAL DTH LIVE (Space HD)
 STAR.+.co | STAR +
 São.Paulo/SP..Comedy.Central.HD.br | São Paulo/SP  Comedy Central HD
 São.Paulo/SP..Comedy.Central.br | São Paulo/SP  Comedy Central
+São.Paulo/SP..Fashion.TV.HD.br | São Paulo/SP  Fashion TV HD
 São.Paulo/SP..HBO.HD.2.³.br | São Paulo/SP  HBO HD 2 ³
 São.Paulo/SP..MTV.HD.³.br | São Paulo/SP  MTV HD ³
 São.Paulo/SP..MTV.Live.HD.br | São Paulo/SP  MTV Live HD
 São.Paulo/SP..MTV.br | São Paulo/SP  MTV
+São.Paulo/SP..Music.Box.Brazil.br | São Paulo/SP  Music Box Brazil
 São.Paulo/SP..Nick.Jr..br | São Paulo/SP  Nick Jr.
 São.Paulo/SP..Nick.Jr.HD.³.br | São Paulo/SP  Nick Jr HD ³
 São.Paulo/SP..Nickelodeon.HD.br | São Paulo/SP  Nickelodeon HD
