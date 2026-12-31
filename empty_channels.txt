@@ -10,7 +10,6 @@
 400006 | GREEN TV
 A.and.E.MUNDO.HD.uy | A and E MUNDO HD
 ATV.pe | ATV HD DIRECTO
-Belo.Horizonte/MG..Polishop.br | Belo Horizonte/MG  Polishop
 CANAL.A.HD.uy | CANAL A HD
 CANAL.EVENTOS.1001.uy | CANAL EVENTOS 1001
 CANAL.EVENTOS.32.uy | CANAL EVENTOS 32
@@ -47,19 +46,11 @@ Paramount.Channel.br | Paramount Channel
 Paramount.Channel.co | Paramount Channel
 RCN.HDTV.2.(RCNHD2).co | RCN HDTV 2 (RCNHD2)
 STAR.+.co | STAR +
-São.Paulo/SP..Band.Sports.HD.³.br | São Paulo/SP  Band Sports HD ³
-São.Paulo/SP..CGTN.br | São Paulo/SP  CGTN
-São.Paulo/SP..Canal.Brasil.br | São Paulo/SP  Canal Brasil
-São.Paulo/SP..Canal.Universitário.br | São Paulo/SP  Canal Universitário
-São.Paulo/SP..Cinemax.HD.³.br | São Paulo/SP  Cinemax HD ³
 São.Paulo/SP..Comedy.Central.HD.br | São Paulo/SP  Comedy Central HD
 São.Paulo/SP..Comedy.Central.br | São Paulo/SP  Comedy Central
-São.Paulo/SP..Disney.Channel.br | São Paulo/SP  Disney Channel
-São.Paulo/SP..DogTV.HD.br | São Paulo/SP  DogTV HD
 São.Paulo/SP..MTV.HD.³.br | São Paulo/SP  MTV HD ³
 São.Paulo/SP..MTV.Live.HD.br | São Paulo/SP  MTV Live HD
 São.Paulo/SP..MTV.br | São Paulo/SP  MTV
-São.Paulo/SP..Multishow.HD.³.br | São Paulo/SP  Multishow HD ³
 São.Paulo/SP..Nick.Jr..br | São Paulo/SP  Nick Jr.
 São.Paulo/SP..Nick.Jr.HD.³.br | São Paulo/SP  Nick Jr HD ³
 São.Paulo/SP..Nickelodeon.HD.br | São Paulo/SP  Nickelodeon HD
@@ -67,15 +58,9 @@ São.Paulo/SP..Nickelodeon.br | São Paulo/SP  Nickelodeon
 São.Paulo/SP..Paramount.Network.HD..br | São Paulo/SP  Paramount Network HD
 São.Paulo/SP..Paramount.Network.br | São Paulo/SP  Paramount Network
 São.Paulo/SP..Polishop.TV.br | São Paulo/SP  Polishop TV
-São.Paulo/SP..Premiere.3.br | São Paulo/SP  Premiere 3
 São.Paulo/SP..STAR.CHANNEL.HD.br | São Paulo/SP  STAR CHANNEL HD
 São.Paulo/SP..Shoptime.TV.br | São Paulo/SP  Shoptime TV
-São.Paulo/SP..Space.HD.³.br | São Paulo/SP  Space HD ³
 São.Paulo/SP..Star.Channel.br | São Paulo/SP  Star Channel
-São.Paulo/SP..TV.Climatempo.br | São Paulo/SP  TV Climatempo
-São.Paulo/SP..TV.Senado.br | São Paulo/SP  TV Senado
-São.Paulo/SP..Telecine.Touch.br | São Paulo/SP  Telecine Touch
-São.Paulo/SP..Terra.Viva.br | São Paulo/SP  Terra Viva
 TRECE | 13 tv HD
 TV.PUBLICA.uy | TV PUBLICA
 WIPR.pr | WIPR
