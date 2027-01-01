@@ -9,6 +9,7 @@
 333612 | TNT SPORTS PREMIUM
 400006 | GREEN TV
 A.and.E.MUNDO.HD.uy | A and E MUNDO HD
+ASPEN.uy | ASPEN
 ATV.pe | ATV HD DIRECTO
 CANAL.A.HD.uy | CANAL A HD
 CANAL.EVENTOS.1001.uy | CANAL EVENTOS 1001
@@ -29,21 +30,25 @@ Canal.Paramount.Channel.(México).sv | Canal Paramount Channel (México)
 Canal.Paramount.Channel.(Panamá).pa | Canal Paramount Channel (Panamá)
 Canal.Paramount.Channel.(República.Dominicana).do | Canal Paramount Channel (República Dominicana)
 Canal.Paramount.Channel.Latinoamérica.sv | Canal Paramount Channel Latinoamérica
+Cine.Platino.cr | Cine Platino
+DW.ESPAÑOL.HD.uy | DW ESPAÑOL HD
 ENTERTAINMENT.TELEVISION.uy | ENTERTAINMENT TELEVISION
 ESPN | ESPN 1 MEX HD | ESPN 1 MEX FHD
 ESPN 2 HD.co | ESPN 2 CO
 EVENTOS.DEPORTIVOS.2.HD.uy | EVENTOS DEPORTIVOS 2 HD
+FOX.SPORTS.PREMIUM.mx | FOX SPORTS PREMIUM
 FRANCE.24.ESPAÑOL.HD.uy | FRANCE 24 ESPAÑOL HD
-FRANCE.24.INGLES.HD.uy | FRANCE 24 INGLES HD
 M+ ACCIÓN HD | ACCION por M+  HD
 M+ CLÁSICOS HD | CLASICOS por M+ HD | CLASICOS por M+ HD (2)
 M+ DRAMA HD | DRAMA por M+ | DRAMA por M+ FHD
 M+ Indie HD | INDIE por M+ | INDIE por M+ FHD
+MAGAZINE.HD.uy | MAGAZINE HD
 NETFLIX.co | NETFLIX
 PRIME.VIDEO.co | PRIME VIDEO
 Paramount Channel.co | PARAMOUNT CHANNEL FHD
 Paramount.Channel.br | Paramount Channel
 Paramount.Channel.co | Paramount Channel
+RAI.HD.uy | RAI HD
 RCN.HDTV.2.(RCNHD2).co | RCN HDTV 2 (RCNHD2)
 STAR.+.co | STAR +
 São.Paulo/SP..Comedy.Central.HD.br | São Paulo/SP  Comedy Central HD
@@ -62,7 +67,6 @@ São.Paulo/SP..STAR.CHANNEL.HD.br | São Paulo/SP  STAR CHANNEL HD
 São.Paulo/SP..Shoptime.TV.br | São Paulo/SP  Shoptime TV
 São.Paulo/SP..Star.Channel.br | São Paulo/SP  Star Channel
 TRECE | 13 tv HD
-TV.PUBLICA.uy | TV PUBLICA
 WIPR.pr | WIPR
 YOUTUBE.KIDS.co | YOUTUBE KIDS
 YOUTUBE.co | YOUTUBE
